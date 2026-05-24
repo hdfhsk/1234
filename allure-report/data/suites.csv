@@ -1,0 +1,6 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","248","test01_add_course","scripts","2026-05-23","passed","2026-05-23","TestContractAPI","test01_add_contract","",""
+"","300","test02_query_course","scripts","2026-05-23","passed","2026-05-23","TestContractAPI","test01_add_contract","",""
+"","323","test03_upload_contract","scripts","2026-05-23","passed","2026-05-23","TestContractAPI","test01_add_contract","",""
+"","254","test04_add_contract","scripts","2026-05-23","passed","2026-05-23","TestContractAPI","test01_add_contract","",""
+"","218","test05_query_contract_list","scripts","2026-05-23","passed","2026-05-23","TestContractAPI","test01_add_contract","",""
